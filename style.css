@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap');
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+.glass {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.8);
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.dark .glass {
+    background: rgba(10, 10, 10, 0.8);
+    border-bottom: 1px solid #1e293b;
+}
+
+/* Project Display Hover */
+.project-display {
+    border: 1px solid #f1f5f9;
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.dark .project-display {
+    border: 1px solid #1e293b;
+}
+
+.project-display:hover {
+    transform: scale(0.98);
+    box-shadow: 0 40px 80px -20px rgba(0,0,0,0.1);
+}
+
+/* Skill Cards */
+.skill-card {
+    padding: 2.5rem;
+    border-radius: 2rem;
+    background: white;
+    border: 1px solid #f1f5f9;
+}
+
+.dark .skill-card {
+    background: #111;
+    border: 1px solid #1e293b;
+}
+
+/* Theme Toggle Button */
+.theme-btn-toggle {
+    transition: all 0.3s ease;
+}
+
+.theme-btn-toggle:hover {
+    background: #f1f5f9;
+}@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap');
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.03em;
+}
+
+.glass-nav {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.dark .glass-nav {
+    background: rgba(8, 8, 8, 0.8);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.theme-toggle {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.dark .theme-toggle {
+    border-color: #222;
+}
+
+.project-preview {
+    border: 1px solid rgba(0,0,0,0.05);
+    transition: transform 0.5s ease;
+}
+
+.dark .project-preview {
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.project-preview:hover {
+    transform: scale(0.98);
+}
+
+.tag {
+    padding: 0.5rem 1rem;
+    background: #f1f5f9;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.dark .tag {
+    background: #111;
+    color: #f4f4f4;
+}
+
+.skill-box {
+    padding: 2rem;
+    background: #fff;
+    border: 1px solid #f1f5f9;
+    text-align: center;
+    font-weight: 800;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.dark .skill-box {
+    background: #0c0c0c;
+    border-color: #1a1a1a;
+}
+
+.skill-box:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
